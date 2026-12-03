@@ -1,0 +1,5 @@
+firmware/Solum/secrets.h
+backend/mosquitto/passwd
+backend/recorder/.env
+backend/recorder/data/
+backend/recorder/node_modules/

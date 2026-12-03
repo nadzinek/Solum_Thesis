@@ -1,0 +1,17 @@
+# the unit: publishes its data, reads its commands
+user solum-01
+topic write solum/solum-01/status
+topic write solum/solum-01/telemetry
+topic write solum/solum-01/alert
+topic write solum/solum-01/cmd/ack
+topic read solum/solum-01/cmd
+
+# the frontend screens: read everything, send commands
+user web
+topic read solum/#
+topic write solum/+/cmd
+
+# the recorder (backend/recorder): reads readings and alerts, never sends commands
+user recorder
+topic read solum/+/telemetry
+topic read solum/+/alert

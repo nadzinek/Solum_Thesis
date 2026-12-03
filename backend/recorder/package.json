@@ -1,0 +1,12 @@
+{
+  "name": "solum-recorder",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env recorder.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mqtt": "5.16.1"
+  }
+}

@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "DM Mono", monospace;
+  --font-serif: "DM Serif Display", serif;
+
+  --color-forest: #264D3B;     /* primary: sidebar, buttons */
+  --color-deep: #1F4A36;       /* OK state */
+  --color-moss: #3E6B57;
+  --color-paper: #F4F1E6;      /* page background */
+  --color-card: #FBFAF5;
+  --color-sand: #EFEBDD;       /* segmented controls, row dividers */
+  --color-line: #E3DDCA;       /* card borders */
+  --color-rule: #CFC9B4;       /* input borders */
+  --color-divider: #DAD4C0;
+  --color-khaki: #B8B197;
+  --color-ink: #1F2D26;        /* body text */
+  --color-head: #1B2B24;       /* headings */
+  --color-body: #4A5A4F;       /* secondary text */
+  --color-muted: #5A6659;      /* labels */
+  --color-sage: #C9D6CB;       /* text on forest */
+  --color-mint: #E3EDE5;
+  --color-mint-ink: #3E5546;
+  --color-clay: #C8694A;       /* accent */
+  --color-clay-dark: #B85A3C;
+  --color-rust: #8A3A1F;       /* danger / triggered */
+  --color-rust-ink: #5E2812;
+  --color-blush: #F6DDD2;
+  --color-amber: #E0B45A;
+  --color-note: #F3E6C4;       /* sample-data notes */
+  --color-note-line: #E2CE98;
+  --color-note-ink: #4D3E12;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
+  a { color: var(--color-forest); }
+  a:hover { color: var(--color-clay-dark); }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--color-forest); outline-offset: 2px; }
+  button { cursor: pointer; }
+}
+
+/* small mono label used on most cards */
+@utility label-mono {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--color-muted);
+}
