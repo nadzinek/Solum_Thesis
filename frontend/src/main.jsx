@@ -14,7 +14,7 @@ import Help from './pages/Help.jsx';
 // old addresses from the first version, so saved links still land somewhere sensible
 const MOVED = { dashboard: 'overview', controls: 'overview', alerts: 'history', graphs: 'history', logs: 'history',
   batch: 'overview', device: 'unit', disconnected: 'overview', profile: 'settings', users: 'settings' };
-
+//test-this shit
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
